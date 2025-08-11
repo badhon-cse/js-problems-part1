@@ -13,5 +13,5 @@ function findLongestWord(str) {
 }
 
 console.log(
-  findLongestWord("I am learning Programming to become a programmerrrrr")
+  findLongestWord("I am learning Programming to become a programmer")
 );
