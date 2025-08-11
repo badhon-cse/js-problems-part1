@@ -1,5 +1,7 @@
 //Write a function to count the number of vowels in a string.
 
+//soution-1
+
 function countVowels(str) {
   let count = 0;
   for (i = 0; i < str.length; i++) {
@@ -20,6 +22,8 @@ function countVowels(str) {
   }
   return count;
 }
+
+//solution-2
 
 function countVowels2(str) {
   const vowels = ["a", "e", "i", "o", "u"];
